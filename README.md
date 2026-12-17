@@ -1,6 +1,6 @@
 # Emprendimiento360
 
-Estudio local de animación para Codex y Claude Code. Describes una historia en español, tu asistente escribe el guion y las escenas, y Emprendimiento360 genera el video vertical en tu equipo con Remotion y FFmpeg. No necesita servidor, activación ni claves de IA. La narración con ElevenLabs es opcional y usa tu propia cuenta.
+Estudio local de animación y edición de video para Codex y Claude Code. Describes una historia en español y tu asistente la convierte en un video animado, o le das un video que ya grabaste y le pone subtítulos, efectos, sonidos, transiciones y elementos visuales para hacerlo más entretenido. Todo se genera en tu equipo con Remotion y FFmpeg. No necesita servidor, activación ni claves de IA. La narración con ElevenLabs es opcional y usa tu propia cuenta.
 
 ## Instalar con el código
 
@@ -16,11 +16,15 @@ Abre la carpeta donde lo instalaste y escribe:
 
 > inicia Emprendimiento360
 
-El asistente muestra el menú: crear desde una idea, trabajar un guion, explorar los 16 estilos, continuar un proyecto o exportar.
+El asistente muestra el menú: crear una animación desde una idea, editar un video que ya tienes, trabajar un guion, explorar los 19 estilos, continuar un proyecto o exportar.
+
+## Editar un video que ya tienes
+
+Elige la opción 2 y da la ruta del video. El asistente lo mira, lo transcribe en tu equipo y te propone la edición: subtítulos que resaltan cada palabra, texto gancho, zooms, flechas, emojis, check, confeti, transiciones, efectos de sonido, cortes de silencios y formato vertical. Ves una previa de 3 segundos antes del video completo. El original no se modifica. La primera transcripción descarga whisper.cpp y su modelo, unos 500 MB.
 
 ## Instalación manual
 
-Descarga `Emprendimiento360-v1.8.zip` de la [versión 1.8](https://github.com/andrescardozocom/emprendimiento360/releases/tag/v1.8), extráelo y ejecuta `node Emprendimiento360/instalar.cjs claude`, `codex` o `ambos` desde esa carpeta.
+Descarga `Emprendimiento360-v1.9.zip` de la [versión 1.9](https://github.com/andrescardozocom/emprendimiento360/releases/tag/v1.9), extráelo y ejecuta `node Emprendimiento360/instalar.cjs claude`, `codex` o `ambos` desde esa carpeta.
 
 ## Requisitos y licencias
 
