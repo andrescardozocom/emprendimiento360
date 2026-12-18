@@ -16,7 +16,11 @@ Abre la carpeta donde lo instalaste y escribe:
 
 > inicia Emprendimiento360
 
-El asistente muestra el menú: crear una animación desde una idea, editar un video que ya tienes, trabajar un guion, explorar los 19 estilos, continuar un proyecto o exportar.
+El asistente muestra el menú: crear una animación desde una idea, editar un video que ya tienes, trabajar un guion o planificar desde una narración o referencia. Al crear una animación te guía paso a paso: idea, estilo (con muestras de los 19), voz de ElevenLabs opcional, música, guion, previa y video final.
+
+## Música de fondo
+
+Incluye 36 canciones libres de derechos (CC0, de FreePD) en 8 ambientes: alegre, motivador, corporativo, tranquilo, tensión, épico, divertido y energía. Si pides música, el estudio la ajusta al largo del video y la baja sola cuando habla la voz. Puedes usarla en videos comerciales sin dar crédito.
 
 ## Editar un video que ya tienes
 
@@ -24,7 +28,7 @@ Elige la opción 2 y da la ruta del video. El asistente lo mira, lo transcribe e
 
 ## Instalación manual
 
-Descarga `Emprendimiento360-v1.9.zip` de la [versión 1.9](https://github.com/andrescardozocom/emprendimiento360/releases/tag/v1.9), extráelo y ejecuta `node Emprendimiento360/instalar.cjs claude`, `codex` o `ambos` desde esa carpeta.
+Descarga `Emprendimiento360-v1.9.1.zip` de la [versión 1.9.1](https://github.com/andrescardozocom/emprendimiento360/releases/tag/v1.9.1), extráelo y ejecuta `node Emprendimiento360/instalar.cjs claude`, `codex` o `ambos` desde esa carpeta.
 
 ## Requisitos y licencias
 
